@@ -116,7 +116,7 @@ def dataset(url, name, desc, place, sid=None):
          "creator": {"@type": "Organization", "@id": BASE + "#firma", "name": "PROFIT ENERGY Konrad Bojakowski", "url": BASE}, "license": "https://creativecommons.org/licenses/by/4.0/", "isBasedOn": "https://danepubliczne.imgw.pl/", "temporalCoverage": f"2010-01-01/{DANE_DO}",
          "spatialCoverage": {"@type": "Place", "name": place}, "dateModified": META['aktualizacja'], "isAccessibleForFree": True,
          "variableMeasured": "stopniodni grzania (HDD), baza 18°C, próg 15°C", "measurementTechnique": "Eurostat: suma (18°C − średnia temperatura dobowa) dla dni ze średnią poniżej 15°C",
-         "creditText": "Źródłem pochodzenia danych jest Instytut Meteorologii i Gospodarki Wodnej – Państwowy Instytut Badawczy. Dane IMGW-PIB zostały przetworzone.",
+         "creditText": "Źródłem pochodzenia danych jest Instytut Meteorologii i Gospodarki Wodnej – Państwowy Instytut Badawczy. Dane Instytutu Meteorologii i Gospodarki Wodnej – Państwowego Instytutu Badawczego zostały przetworzone.",
          "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json",
                            "contentUrl": f"https://cdn.jsdelivr.net/gh/ProfitEnergy/stopniodni@main/dane/stopniodni/{sid or 'stacje'}.json"},
                           {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://cdn.jsdelivr.net/gh/ProfitEnergy/stopniodni@main/dane/csv/stopniodni_miesieczne.csv"}], "sameAs": GITHUB}
@@ -184,7 +184,7 @@ body = f'''<div class="tldr"><b>W skrócie</b><strong>Stopniodni (liczba stopnio
 <p>To uproszczenie dla części zużycia zależnej od pogody. Ciepła woda i straty stałe nie zależą od temperatury zewnętrznej, dlatego <a href="kalkulator-kosztow-ogrzewania.html">kalkulator kosztów ogrzewania</a> wyznacza je osobno z faktur (regresja zgodna z protokołem IPMVP). Całą metodę opisuję w poradniku <a href="poradnik-metoda-stopniodni.html">Metoda stopniodni</a>, a dla Warszawy szczegółowe tabele są na stronie <a href="stopniodni-warszawa.html">Stopniodni Warszawa</a>.</p>
 
 <h2>Skąd są dane</h2>
-<p>Źródłem pochodzenia danych jest Instytut Meteorologii i Gospodarki Wodnej – Państwowy Instytut Badawczy (dobowe dane synoptyczne, średnia dobowa temperatura powietrza). Dane IMGW-PIB zostały przetworzone: obliczenie stopniodni, uzupełnienie pojedynczych braków wartością z najbliższej stacji. Pomijam stacje wysokogórskie i stacje z ponad 10% uzupełnionych dni. Przeliczenie wykonuje się automatycznie co miesiąc, a pliki z danymi są publicznie dostępne w repozytorium <a href="{GITHUB}" target="_blank" rel="noopener">ProfitEnergy/stopniodni</a> na GitHubie.</p>
+<p>Źródłem pochodzenia danych jest Instytut Meteorologii i Gospodarki Wodnej – Państwowy Instytut Badawczy. Wykorzystuję dobowe dane synoptyczne – średnią dobową temperaturę powietrza. Dane Instytutu Meteorologii i Gospodarki Wodnej – Państwowego Instytutu Badawczego zostały przetworzone: obliczenie stopniodni, uzupełnienie pojedynczych braków wartością z najbliższej stacji. Pomijam stacje wysokogórskie i stacje z ponad 10% uzupełnionych dni. Przeliczenie wykonuje się automatycznie co miesiąc, a pliki z danymi są publicznie dostępne w repozytorium <a href="{GITHUB}" target="_blank" rel="noopener">ProfitEnergy/stopniodni</a> na GitHubie.</p>
 
 <div class="sources"><b>Źródła</b><ul>
 <li><a href="https://danepubliczne.imgw.pl/" target="_blank" rel="noopener">IMGW-PIB – dane publiczne (dobowe dane synoptyczne)</a></li>
@@ -254,7 +254,7 @@ body = f'''<div class="tldr"><b>W skrócie</b><span id="sd-tldr">{html_tldr(Iw, 
 <li><a href="https://danepubliczne.imgw.pl/" target="_blank" rel="noopener">IMGW-PIB – dane publiczne (dobowe dane synoptyczne, stacja Warszawa-Okęcie)</a></li>
 <li><a href="https://ec.europa.eu/eurostat/cache/metadata/en/nrg_chdd_esms.htm" target="_blank" rel="noopener">Eurostat – metodologia stopniodni grzania</a></li>
 <li><a href="{GITHUB}" target="_blank" rel="noopener">Repozytorium danych ProfitEnergy/stopniodni (GitHub)</a></li></ul></div>
-<p class="sd-do">Źródłem pochodzenia danych jest Instytut Meteorologii i Gospodarki Wodnej – Państwowy Instytut Badawczy. Dane IMGW-PIB zostały przetworzone.</p>
+<p class="sd-do">Źródłem pochodzenia danych jest Instytut Meteorologii i Gospodarki Wodnej – Państwowy Instytut Badawczy. Dane Instytutu Meteorologii i Gospodarki Wodnej – Państwowego Instytutu Badawczego zostały przetworzone.</p>
 '''
 ys = sorted(Iw['base'], key=lambda y: Iw['sez'][y])
 FAQ = [
