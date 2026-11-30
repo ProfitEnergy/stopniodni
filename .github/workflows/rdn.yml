@@ -44,5 +44,5 @@ jobs:
           else
             git commit -m "Ceny RDN (PSE) $(date -u +%Y-%m-%dT%H:%MZ)"
             git pull --rebase -q || true
-            git push
+            git pull --rebase --autostash && git push
           fi
