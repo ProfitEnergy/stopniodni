@@ -84,8 +84,14 @@ def main():
                 m = json.load(f)
             if d.isoformat() in m:
                 ost[d.isoformat()] = m[d.isoformat()]
+    from datetime import datetime, timezone
+    ostatnia_doba = max(ost) if ost else None
     with open(os.path.join(OUT, 'ostatnie.json'), 'w', encoding='utf-8') as f:
-        json.dump({'zrodlo': 'PSE S.A., cena SDAC (api.raporty.pse.pl)', 'dni': ost}, f, ensure_ascii=False, separators=(',', ':'))
+        json.dump({'zrodlo': 'PSE S.A., cena SDAC (api.raporty.pse.pl)',
+                   'aktualizacja': datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%MZ'),
+                   'ostatnia_doba': ostatnia_doba, 'dni': ost}, f, ensure_ascii=False, separators=(',', ':'))
+    if jutro.isoformat() not in ost and datetime.now().hour >= 15:
+        print('UWAGA: brak cen na jutro (%s) po 15:00 – sprawdz API PSE' % jutro.isoformat())
     print('dni zapisanych:', n)
 
 
