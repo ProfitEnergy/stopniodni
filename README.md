@@ -9,6 +9,10 @@ Z tych danych korzysta bezpłatny
 [kalkulator kosztów ogrzewania](https://energetycznybroker.pl/kalkulator-kosztow-ogrzewania.html)
 na energetycznybroker.pl, prowadzony przez PROFIT ENERGY Konrad Bojakowski – niezależnego doradcę i brokera energetycznego z Warszawy.
 
+Gotowe liczby bez pobierania plików: [stopniodni dla 19 miast, miesiąc po miesiącu](https://energetycznybroker.pl/stopniodni.html),
+[stopniodni dla każdej z 2324 gmin](https://energetycznybroker.pl/stopniodni-dla-gminy.html) oraz
+[bezpłatny widżet stopniodni do wstawienia na stronę gminy, spółdzielni lub wspólnoty](https://energetycznybroker.pl/jak-wstawic-widzet-stopniodni.html).
+
 ## Czym są stopniodni
 
 Stopniodni grzania mierzą, jak zimny był dany okres. Dla każdego dnia ze średnią temperaturą poniżej 15°C
@@ -69,10 +73,6 @@ Licencja opracowania: CC BY 4.0 – przy wykorzystaniu prosimy o podanie źród�
 ## Ceny RDN (rynek dnia następnego) – kopia danych PSE
 
 Folder `dane/rdn/` to kopia publicznych cen SDAC dla Polski z API PSE S.A. (`api.raporty.pse.pl/api/csdac-pln`), w zł/MWh, co 15 minut, od 14.06.2024. Pliki `RRRR-MM.json` (doba → lista `[okres, cena]`) i `ostatnie.json` (ostatnie 3 doby). Aktualizacja co godzinę (`.github/workflows/rdn.yml`). Używane jako zapas przez stronę https://energetycznybroker.pl/ceny-energii-rdn.html, gdy API PSE nie odpowiada. Źródło danych: PSE S.A.
-
-## Gaz – indeks TGEgasDA (Rynek Dnia Następnego gazu) – kopia danych TGE
-
-`dane/rdng/tgegasda.json` – dzienny indeks TGEgasDA (zł/MWh) od 2023 r., z publicznych danych opóźnionych TGE S.A. (wykres indeksu na tge.pl/gaz-rdn). Aktualizacja co godzinę (`.github/workflows/rdng.yml`). Używane przez https://energetycznybroker.pl/ceny-gazu-rdn.html. Źródło danych: TGE S.A.
 
 ## Opinie – liczniki na energetycznybroker.pl
 
