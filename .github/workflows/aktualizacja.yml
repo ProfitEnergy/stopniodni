@@ -2,8 +2,9 @@ name: Aktualizacja danych IMGW
 
 on:
   schedule:
-    # IMGW publikuje dane synoptyczne ok. 5. dnia roboczego miesiąca – sprawdzamy 8. i 15.
-    - cron: '17 6 8,15 * *'
+    # IMGW publikuje dane synoptyczne ok. 5. dnia roboczego miesiąca, bywa że później – sprawdzamy co 5 dni
+    # (1., 6., 11., 16., 21., 26. i 31. dnia miesiąca); gdy nie ma nowych danych, skrypt kończy bez zmian.
+    - cron: '17 6 */5 * *'
   workflow_dispatch:
 
 permissions:
@@ -33,3 +34,4 @@ jobs:
             git pull --rebase --autostash && git push
             for f in dane/stopniodni/*.json dane/csv/*.csv; do curl -s "https://purge.jsdelivr.net/gh/ProfitEnergy/stopniodni@main/$f" > /dev/null || true; done
           fi
+
