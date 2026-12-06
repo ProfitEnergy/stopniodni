@@ -201,6 +201,7 @@ kod_stacji,nazwa_stacji,rok,miesiac,stopniodni,dni_z_danymi,dni_w_miesiacu,sredn
 349190600,Bielsko-Biała,2026,8,7.9,31,31,20.4
 349190600,Bielsko-Biała,2026,9,89.3,30,30,15.1
 349190600,Bielsko-Biała,2026,10,239.7,31,31,10.1
+349190600,Bielsko-Biała,2026,11,455.8,30,30,2.8
 349190625,Zakopane,2010,1,760.4,31,31,-6.5
 349190625,Zakopane,2010,2,597.8,28,28,-3.3
 349190625,Zakopane,2010,3,551.0,31,31,0.2
@@ -403,6 +404,7 @@ kod_stacji,nazwa_stacji,rok,miesiac,stopniodni,dni_z_danymi,dni_w_miesiacu,sredn
 349190625,Zakopane,2026,8,37.3,31,31,17.6
 349190625,Zakopane,2026,9,181.6,30,30,11.9
 349190625,Zakopane,2026,10,333.8,31,31,7.2
+349190625,Zakopane,2026,11,551.7,30,30,-0.4
 349200660,Nowy Sącz,2010,1,730.7,31,31,-5.6
 349200660,Nowy Sącz,2010,2,533.2,28,28,-1.0
 349200660,Nowy Sącz,2010,3,446.1,31,31,3.6
@@ -605,6 +607,7 @@ kod_stacji,nazwa_stacji,rok,miesiac,stopniodni,dni_z_danymi,dni_w_miesiacu,sredn
 349200660,Nowy Sącz,2026,8,4.4,31,31,20.0
 349200660,Nowy Sącz,2026,9,87.1,30,30,14.8
 349200660,Nowy Sącz,2026,10,252.4,31,31,9.8
+349200660,Nowy Sącz,2026,11,457.0,30,30,2.8
 349210670,Krosno,2010,1,747.8,31,31,-6.1
 349210670,Krosno,2010,2,543.5,28,28,-1.4
 349210670,Krosno,2010,3,463.8,31,31,3.0
@@ -807,6 +810,7 @@ kod_stacji,nazwa_stacji,rok,miesiac,stopniodni,dni_z_danymi,dni_w_miesiacu,sredn
 349210670,Krosno,2026,8,0.0,31,31,20.7
 349210670,Krosno,2026,9,90.3,30,30,15.0
 349210670,Krosno,2026,10,242.0,31,31,10.1
+349210670,Krosno,2026,11,460.2,30,30,2.7
 349220690,Lesko,2010,1,744.5,31,31,-6.0
 349220690,Lesko,2010,2,546.4,28,28,-1.5
 349220690,Lesko,2010,3,485.1,31,31,2.4
@@ -1009,6 +1013,7 @@ kod_stacji,nazwa_stacji,rok,miesiac,stopniodni,dni_z_danymi,dni_w_miesiacu,sredn
 349220690,Lesko,2026,8,3.1,31,31,19.7
 349220690,Lesko,2026,9,113.8,30,30,14.1
 349220690,Lesko,2026,10,269.6,31,31,9.3
+349220690,Lesko,2026,11,473.9,30,30,2.2
 350150500,Jelenia Góra,2010,1,764.7,31,31,-6.7
 350150500,Jelenia Góra,2010,2,562.5,28,28,-2.1
 350150500,Jelenia Góra,2010,3,485.0,31,31,2.4
@@ -1211,6 +1216,7 @@ kod_stacji,nazwa_stacji,rok,miesiac,stopniodni,dni_z_danymi,dni_w_miesiacu,sredn
 350150500,Jelenia Góra,2026,8,27.7,31,31,18.0
 350150500,Jelenia Góra,2026,9,127.5,30,30,13.5
 350150500,Jelenia Góra,2026,10,278.3,31,31,9.0
+350150500,Jelenia Góra,2026,11,474.5,30,30,2.2
 350160520,Kłodzko,2010,1,762.8,31,31,-6.6
 350160520,Kłodzko,2010,2,559.4,28,28,-2.0
 350160520,Kłodzko,2010,3,470.9,31,31,2.8
@@ -1413,6 +1419,7 @@ kod_stacji,nazwa_stacji,rok,miesiac,stopniodni,dni_z_danymi,dni_w_miesiacu,sredn
 350160520,Kłodzko,2026,8,17.2,31,31,19.0
 350160520,Kłodzko,2026,9,117.1,30,30,14.0
 350160520,Kłodzko,2026,10,273.7,31,31,9.2
+350160520,Kłodzko,2026,11,464.9,30,30,2.5
 350170530,Opole,2010,1,737.0,31,31,-5.8
 350170530,Opole,2010,2,522.3,28,28,-0.7
 350170530,Opole,2010,3,432.3,31,31,4.0
@@ -1615,6 +1622,7 @@ kod_stacji,nazwa_stacji,rok,miesiac,stopniodni,dni_z_danymi,dni_w_miesiacu,sredn
 350170530,Opole,2026,8,4.7,31,31,20.5
 350170530,Opole,2026,9,85.9,30,30,15.0
 350170530,Opole,2026,10,249.6,31,31,9.9
+350170530,Opole,2026,11,447.5,30,30,3.1
 350180540,Racibórz,2010,1,750.4,31,31,-6.2
 350180540,Racibórz,2010,2,545.5,28,28,-1.5
 350180540,Racibórz,2010,3,432.7,31,31,4.0
@@ -1817,6 +1825,7 @@ kod_stacji,nazwa_stacji,rok,miesiac,stopniodni,dni_z_danymi,dni_w_miesiacu,sredn
 350180540,Racibórz,2026,8,5.3,31,31,20.5
 350180540,Racibórz,2026,9,63.4,30,30,15.5
 350180540,Racibórz,2026,10,237.1,31,31,10.3
+350180540,Racibórz,2026,11,440.5,30,30,3.3
 350190550,Częstochowa,2010,1,766.8,31,31,-6.7
 350190550,Częstochowa,2010,2,548.2,28,28,-1.6
 350190550,Częstochowa,2010,3,455.9,31,31,3.3
@@ -2019,6 +2028,7 @@ kod_stacji,nazwa_stacji,rok,miesiac,stopniodni,dni_z_danymi,dni_w_miesiacu,sredn
 350190550,Częstochowa,2026,8,9.7,31,31,20.4
 350190550,Częstochowa,2026,9,85.8,30,30,14.8
 350190550,Częstochowa,2026,10,243.5,31,31,9.9
+350190550,Częstochowa,2026,11,461.2,30,30,2.6
 350190560,Katowice-Muchowiec,2010,1,743.6,31,31,-6.0
 350190560,Katowice-Muchowiec,2010,2,538.2,28,28,-1.2
 350190560,Katowice-Muchowiec,2010,3,445.4,31,31,3.5
@@ -2221,6 +2231,7 @@ kod_stacji,nazwa_stacji,rok,miesiac,stopniodni,dni_z_danymi,dni_w_miesiacu,sredn
 350190560,Katowice-Muchowiec,2026,8,5.6,31,31,20.4
 350190560,Katowice-Muchowiec,2026,9,91.2,30,30,14.8
 350190560,Katowice-Muchowiec,2026,10,265.2,31,31,9.4
+350190560,Katowice-Muchowiec,2026,11,461.3,30,30,2.6
 350190566,Kraków-Balice,2010,1,759.6,31,31,-6.5
 350190566,Kraków-Balice,2010,2,572.4,28,28,-2.4
 350190566,Kraków-Balice,2010,3,462.7,31,31,3.1
@@ -2423,6 +2434,7 @@ kod_stacji,nazwa_stacji,rok,miesiac,stopniodni,dni_z_danymi,dni_w_miesiacu,sredn
 350190566,Kraków-Balice,2026,8,4.9,31,31,20.5
 350190566,Kraków-Balice,2026,9,79.1,30,30,15.1
 350190566,Kraków-Balice,2026,10,257.5,31,31,9.6
+350190566,Kraków-Balice,2026,11,461.0,30,30,2.6
 350200570,Kielce-Suków,2010,1,783.1,31,31,-7.3
 350200570,Kielce-Suków,2010,2,561.8,28,28,-2.1
 350200570,Kielce-Suków,2010,3,488.7,31,31,2.2
@@ -2625,6 +2637,7 @@ kod_stacji,nazwa_stacji,rok,miesiac,stopniodni,dni_z_danymi,dni_w_miesiacu,sredn
 350200570,Kielce-Suków,2026,8,12.2,31,31,19.6
 350200570,Kielce-Suków,2026,9,111.2,30,30,14.1
 350200570,Kielce-Suków,2026,10,275.0,31,31,9.0
+350200570,Kielce-Suków,2026,11,480.6,30,30,2.0
 350200575,Tarnów,2010,1,745.8,31,31,-6.1
 350200575,Tarnów,2010,2,518.4,28,28,-0.5
 350200575,Tarnów,2010,3,426.2,31,31,4.2
@@ -2827,6 +2840,7 @@ kod_stacji,nazwa_stacji,rok,miesiac,stopniodni,dni_z_danymi,dni_w_miesiacu,sredn
 350200575,Tarnów,2026,8,4.0,31,31,20.6
 350200575,Tarnów,2026,9,75.7,30,30,15.5
 350200575,Tarnów,2026,10,235.2,31,31,10.4
+350200575,Tarnów,2026,11,446.8,30,30,3.1
 350210585,Sandomierz,2010,1,793.6,31,31,-7.6
 350210585,Sandomierz,2010,2,554.4,28,28,-1.8
 350210585,Sandomierz,2010,3,446.8,31,31,3.6
@@ -3029,6 +3043,7 @@ kod_stacji,nazwa_stacji,rok,miesiac,stopniodni,dni_z_danymi,dni_w_miesiacu,sredn
 350210585,Sandomierz,2026,8,0.0,31,31,20.3
 350210585,Sandomierz,2026,9,83.7,30,30,15.1
 350210585,Sandomierz,2026,10,243.1,31,31,10.1
+350210585,Sandomierz,2026,11,461.6,30,30,2.6
 350220580,Rzeszów-Jasionka,2010,1,767.1,31,31,-6.7
 350220580,Rzeszów-Jasionka,2010,2,560.6,28,28,-2.0
 350220580,Rzeszów-Jasionka,2010,3,453.7,31,31,3.4
@@ -3231,6 +3246,7 @@ kod_stacji,nazwa_stacji,rok,miesiac,stopniodni,dni_z_danymi,dni_w_miesiacu,sredn
 350220580,Rzeszów-Jasionka,2026,8,0.0,31,31,20.8
 350220580,Rzeszów-Jasionka,2026,9,83.6,30,30,15.2
 350220580,Rzeszów-Jasionka,2026,10,243.0,31,31,10.1
+350220580,Rzeszów-Jasionka,2026,11,456.1,30,30,2.8
 350230595,Zamość,2015,3,416.8,31,31,4.6
 350230595,Zamość,2015,4,291.9,30,30,8.0
 350230595,Zamość,2015,5,157.1,31,31,12.7
@@ -3371,6 +3387,7 @@ kod_stacji,nazwa_stacji,rok,miesiac,stopniodni,dni_z_danymi,dni_w_miesiacu,sredn
 350230595,Zamość,2026,8,6.5,31,31,19.9
 350230595,Zamość,2026,9,97.0,30,30,14.6
 350230595,Zamość,2026,10,252.5,31,31,9.8
+350230595,Zamość,2026,11,469.6,30,30,2.3
 351150400,Zielona Góra,2010,1,759.3,31,31,-6.5
 351150400,Zielona Góra,2010,2,535.4,28,28,-1.1
 351150400,Zielona Góra,2010,3,432.9,31,31,3.9
@@ -3573,6 +3590,7 @@ kod_stacji,nazwa_stacji,rok,miesiac,stopniodni,dni_z_danymi,dni_w_miesiacu,sredn
 351150400,Zielona Góra,2026,8,3.2,31,31,19.5
 351150400,Zielona Góra,2026,9,51.5,30,30,15.7
 351150400,Zielona Góra,2026,10,207.0,31,31,11.0
+351150400,Zielona Góra,2026,11,465.0,30,30,2.5
 351160415,Legnica,2010,1,740.2,31,31,-5.9
 351160415,Legnica,2010,2,527.4,28,28,-0.8
 351160415,Legnica,2010,3,425.0,31,31,4.3
@@ -3775,6 +3793,7 @@ kod_stacji,nazwa_stacji,rok,miesiac,stopniodni,dni_z_danymi,dni_w_miesiacu,sredn
 351160415,Legnica,2026,8,0.0,31,31,20.5
 351160415,Legnica,2026,9,42.7,30,30,15.9
 351160415,Legnica,2026,10,212.2,31,31,11.0
+351160415,Legnica,2026,11,432.9,30,30,3.6
 351160418,Leszno,2010,1,759.0,31,31,-6.5
 351160418,Leszno,2010,2,540.4,28,28,-1.3
 351160418,Leszno,2010,3,438.4,31,31,3.9
@@ -3977,6 +3996,7 @@ kod_stacji,nazwa_stacji,rok,miesiac,stopniodni,dni_z_danymi,dni_w_miesiacu,sredn
 351160418,Leszno,2026,8,6.7,31,31,19.5
 351160418,Leszno,2026,9,67.8,30,30,15.3
 351160418,Leszno,2026,10,228.1,31,31,10.6
+351160418,Leszno,2026,11,452.4,30,30,2.9
 351160424,Wrocław-Strachowice,2010,1,737.9,31,31,-5.8
 351160424,Wrocław-Strachowice,2010,2,529.3,28,28,-0.9
 351160424,Wrocław-Strachowice,2010,3,432.8,31,31,4.0
@@ -4179,6 +4199,7 @@ kod_stacji,nazwa_stacji,rok,miesiac,stopniodni,dni_z_danymi,dni_w_miesiacu,sredn
 351160424,Wrocław-Strachowice,2026,8,3.1,31,31,20.6
 351160424,Wrocław-Strachowice,2026,9,57.4,30,30,15.6
 351160424,Wrocław-Strachowice,2026,10,225.2,31,31,10.5
+351160424,Wrocław-Strachowice,2026,11,441.6,30,30,3.3
 351180435,Kalisz,2010,1,774.6,31,31,-7.0
 351180435,Kalisz,2010,2,539.8,28,28,-1.3
 351180435,Kalisz,2010,3,438.3,31,31,3.9
@@ -4381,6 +4402,7 @@ kod_stacji,nazwa_stacji,rok,miesiac,stopniodni,dni_z_danymi,dni_w_miesiacu,sredn
 351180435,Kalisz,2026,8,6.7,31,31,19.6
 351180435,Kalisz,2026,9,55.8,30,30,15.5
 351180435,Kalisz,2026,10,215.2,31,31,10.6
+351180435,Kalisz,2026,11,455.8,30,30,2.8
 351180455,Wieluń,2010,1,770.8,31,31,-6.9
 351180455,Wieluń,2010,2,544.3,28,28,-1.4
 351180455,Wieluń,2010,3,446.6,31,31,3.6
@@ -4583,6 +4605,7 @@ kod_stacji,nazwa_stacji,rok,miesiac,stopniodni,dni_z_danymi,dni_w_miesiacu,sredn
 351180455,Wieluń,2026,8,0.0,31,31,20.3
 351180455,Wieluń,2026,9,66.7,30,30,15.3
 351180455,Wieluń,2026,10,236.6,31,31,10.2
+351180455,Wieluń,2026,11,454.1,30,30,2.9
 351190465,Łódź-Lublinek,2010,1,782.2,31,31,-7.2
 351190465,Łódź-Lublinek,2010,2,544.3,28,28,-1.4
 351190465,Łódź-Lublinek,2010,3,462.9,31,31,3.1
@@ -4785,6 +4808,7 @@ kod_stacji,nazwa_stacji,rok,miesiac,stopniodni,dni_z_danymi,dni_w_miesiacu,sredn
 351190465,Łódź-Lublinek,2026,8,12.8,31,31,18.8
 351190465,Łódź-Lublinek,2026,9,99.2,30,30,14.5
 351190465,Łódź-Lublinek,2026,10,264.4,31,31,9.4
+351190465,Łódź-Lublinek,2026,11,466.1,30,30,2.5
 351190469,Sulejów,2010,1,798.1,31,31,-7.7
 351190469,Sulejów,2010,2,559.4,28,28,-2.0
 351190469,Sulejów,2010,3,471.4,31,31,2.8
@@ -4987,6 +5011,7 @@ kod_stacji,nazwa_stacji,rok,miesiac,stopniodni,dni_z_danymi,dni_w_miesiacu,sredn
 351190469,Sulejów,2026,8,7.8,31,31,19.8
 351190469,Sulejów,2026,9,88.0,30,30,14.8
 351190469,Sulejów,2026,10,262.7,31,31,9.5
+351190469,Sulejów,2026,11,467.5,30,30,2.4
 351210488,Kozienice,2010,1,821.1,31,31,-8.5
 351210488,Kozienice,2010,2,560.0,28,28,-2.0
 351210488,Kozienice,2010,3,445.0,31,31,3.6
@@ -5189,6 +5214,7 @@ kod_stacji,nazwa_stacji,rok,miesiac,stopniodni,dni_z_danymi,dni_w_miesiacu,sredn
 351210488,Kozienice,2026,8,7.5,31,31,19.3
 351210488,Kozienice,2026,9,85.3,30,30,14.9
 351210488,Kozienice,2026,10,263.3,31,31,9.5
+351210488,Kozienice,2026,11,464.8,30,30,2.5
 351220495,Lublin-Radawiec,2010,1,824.1,31,31,-8.6
 351220495,Lublin-Radawiec,2010,2,575.5,28,28,-2.6
 351220495,Lublin-Radawiec,2010,3,476.9,31,31,2.6
@@ -5391,6 +5417,7 @@ kod_stacji,nazwa_stacji,rok,miesiac,stopniodni,dni_z_danymi,dni_w_miesiacu,sredn
 351220495,Lublin-Radawiec,2026,8,7.3,31,31,19.8
 351220495,Lublin-Radawiec,2026,9,87.9,30,30,14.7
 351220495,Lublin-Radawiec,2026,10,255.6,31,31,9.7
+351220495,Lublin-Radawiec,2026,11,472.2,30,30,2.3
 351230497,Włodawa,2010,1,837.2,31,31,-9.0
 351230497,Włodawa,2010,2,584.8,28,28,-2.9
 351230497,Włodawa,2010,3,468.3,31,31,2.9
@@ -5593,6 +5620,7 @@ kod_stacji,nazwa_stacji,rok,miesiac,stopniodni,dni_z_danymi,dni_w_miesiacu,sredn
 351230497,Włodawa,2026,8,7.5,31,31,19.2
 351230497,Włodawa,2026,9,97.3,30,30,14.3
 351230497,Włodawa,2026,10,258.2,31,31,9.6
+351230497,Włodawa,2026,11,474.2,30,30,2.2
 352140310,Słubice,2010,1,730.0,31,31,-5.5
 352140310,Słubice,2010,2,511.3,28,28,-0.3
 352140310,Słubice,2010,3,421.0,31,31,4.4
@@ -5795,6 +5823,7 @@ kod_stacji,nazwa_stacji,rok,miesiac,stopniodni,dni_z_danymi,dni_w_miesiacu,sredn
 352140310,Słubice,2026,8,0.0,31,31,19.5
 352140310,Słubice,2026,9,33.1,30,30,16.1
 352140310,Słubice,2026,10,206.0,31,31,11.2
+352140310,Słubice,2026,11,452.4,30,30,2.9
 352150300,Gorzów Wielkopolski,2010,1,754.7,31,31,-6.3
 352150300,Gorzów Wielkopolski,2010,2,528.1,28,28,-0.9
 352150300,Gorzów Wielkopolski,2010,3,435.4,31,31,4.0
@@ -5997,6 +6026,7 @@ kod_stacji,nazwa_stacji,rok,miesiac,stopniodni,dni_z_danymi,dni_w_miesiacu,sredn
 352150300,Gorzów Wielkopolski,2026,8,3.5,31,31,19.4
 352150300,Gorzów Wielkopolski,2026,9,44.9,30,30,15.5
 352150300,Gorzów Wielkopolski,2026,10,220.8,31,31,10.9
+352150300,Gorzów Wielkopolski,2026,11,462.3,30,30,2.6
 352160330,Poznań-Ławica,2010,1,759.5,31,31,-6.5
 352160330,Poznań-Ławica,2010,2,532.4,28,28,-1.0
 352160330,Poznań-Ławica,2010,3,444.2,31,31,3.6
@@ -6199,6 +6229,7 @@ kod_stacji,nazwa_stacji,rok,miesiac,stopniodni,dni_z_danymi,dni_w_miesiacu,sredn
 352160330,Poznań-Ławica,2026,8,6.5,31,31,19.4
 352160330,Poznań-Ławica,2026,9,49.7,30,30,15.6
 352160330,Poznań-Ławica,2026,10,217.1,31,31,10.9
+352160330,Poznań-Ławica,2026,11,457.6,30,30,2.7
 352190360,Płock,2010,1,813.2,31,31,-8.2
 352190360,Płock,2010,2,566.7,28,28,-2.2
 352190360,Płock,2010,3,448.9,31,31,3.5
@@ -6401,6 +6432,7 @@ kod_stacji,nazwa_stacji,rok,miesiac,stopniodni,dni_z_danymi,dni_w_miesiacu,sredn
 352190360,Płock,2026,8,3.6,31,31,19.0
 352190360,Płock,2026,9,67.7,30,30,15.4
 352190360,Płock,2026,10,236.3,31,31,10.2
+352190360,Płock,2026,11,465.3,30,30,2.5
 352200375,Warszawa-Okęcie,2010,1,806.9,31,31,-8.0
 352200375,Warszawa-Okęcie,2010,2,556.3,28,28,-1.9
 352200375,Warszawa-Okęcie,2010,3,434.9,31,31,3.9
@@ -6603,6 +6635,7 @@ kod_stacji,nazwa_stacji,rok,miesiac,stopniodni,dni_z_danymi,dni_w_miesiacu,sredn
 352200375,Warszawa-Okęcie,2026,8,0.0,31,31,20.1
 352200375,Warszawa-Okęcie,2026,9,56.5,30,30,15.6
 352200375,Warszawa-Okęcie,2026,10,228.5,31,31,10.4
+352200375,Warszawa-Okęcie,2026,11,455.8,30,30,2.8
 352220385,Siedlce,2010,1,845.0,31,31,-9.3
 352220385,Siedlce,2010,2,582.3,28,28,-2.8
 352220385,Siedlce,2010,3,457.6,31,31,3.2
@@ -6805,6 +6838,7 @@ kod_stacji,nazwa_stacji,rok,miesiac,stopniodni,dni_z_danymi,dni_w_miesiacu,sredn
 352220385,Siedlce,2026,8,13.7,31,31,19.1
 352220385,Siedlce,2026,9,89.3,30,30,14.7
 352220385,Siedlce,2026,10,252.8,31,31,9.8
+352220385,Siedlce,2026,11,471.2,30,30,2.3
 352230399,Terespol,2010,1,841.4,31,31,-9.1
 352230399,Terespol,2010,2,587.7,28,28,-3.0
 352230399,Terespol,2010,3,463.8,31,31,3.0
@@ -7007,6 +7041,7 @@ kod_stacji,nazwa_stacji,rok,miesiac,stopniodni,dni_z_danymi,dni_w_miesiacu,sredn
 352230399,Terespol,2026,8,7.4,31,31,19.4
 352230399,Terespol,2026,9,83.2,30,30,14.7
 352230399,Terespol,2026,10,251.4,31,31,9.8
+352230399,Terespol,2026,11,468.5,30,30,2.4
 353140200,Świnoujście,2010,1,702.6,31,31,-4.7
 353140200,Świnoujście,2010,2,522.1,28,28,-0.6
 353140200,Świnoujście,2010,3,444.5,31,31,3.7
@@ -7209,6 +7244,7 @@ kod_stacji,nazwa_stacji,rok,miesiac,stopniodni,dni_z_danymi,dni_w_miesiacu,sredn
 353140200,Świnoujście,2026,8,3.8,31,31,18.8
 353140200,Świnoujście,2026,9,45.2,30,30,15.5
 353140200,Świnoujście,2026,10,205.2,31,31,11.3
+353140200,Świnoujście,2026,11,431.6,30,30,3.6
 353140205,Szczecin,2010,1,730.6,31,31,-5.6
 353140205,Szczecin,2010,2,516.0,28,28,-0.4
 353140205,Szczecin,2010,3,433.9,31,31,4.0
@@ -7411,6 +7447,7 @@ kod_stacji,nazwa_stacji,rok,miesiac,stopniodni,dni_z_danymi,dni_w_miesiacu,sredn
 353140205,Szczecin,2026,8,0.0,31,31,19.1
 353140205,Szczecin,2026,9,53.1,30,30,15.5
 353140205,Szczecin,2026,10,210.8,31,31,11.0
+353140205,Szczecin,2026,11,449.7,30,30,3.0
 353160230,Piła,2010,1,774.7,31,31,-7.0
 353160230,Piła,2010,2,542.3,28,28,-1.4
 353160230,Piła,2010,3,474.9,31,31,2.7
@@ -7613,6 +7650,7 @@ kod_stacji,nazwa_stacji,rok,miesiac,stopniodni,dni_z_danymi,dni_w_miesiacu,sredn
 353160230,Piła,2026,8,6.7,31,31,18.3
 353160230,Piła,2026,9,81.8,30,30,14.6
 353160230,Piła,2026,10,236.9,31,31,10.3
+353160230,Piła,2026,11,467.2,30,30,2.4
 353170235,Chojnice,2010,1,798.5,31,31,-7.8
 353170235,Chojnice,2010,2,573.4,28,28,-2.5
 353170235,Chojnice,2010,3,490.7,31,31,2.2
@@ -7815,6 +7853,7 @@ kod_stacji,nazwa_stacji,rok,miesiac,stopniodni,dni_z_danymi,dni_w_miesiacu,sredn
 353170235,Chojnice,2026,8,10.4,31,31,17.7
 353170235,Chojnice,2026,9,94.9,30,30,14.3
 353170235,Chojnice,2026,10,252.0,31,31,9.9
+353170235,Chojnice,2026,11,482.2,30,30,1.9
 353180250,Toruń,2010,1,797.3,31,31,-7.7
 353180250,Toruń,2010,2,560.5,28,28,-2.0
 353180250,Toruń,2010,3,450.6,31,31,3.4
@@ -8017,6 +8056,7 @@ kod_stacji,nazwa_stacji,rok,miesiac,stopniodni,dni_z_danymi,dni_w_miesiacu,sredn
 353180250,Toruń,2026,8,3.4,31,31,18.7
 353180250,Toruń,2026,9,64.7,30,30,15.2
 353180250,Toruń,2026,10,231.0,31,31,10.4
+353180250,Toruń,2026,11,470.1,30,30,2.3
 353200270,Mława,2010,1,834.4,31,31,-8.9
 353200270,Mława,2010,2,588.8,28,28,-3.0
 353200270,Mława,2010,3,486.9,31,31,2.3
@@ -8219,6 +8259,7 @@ kod_stacji,nazwa_stacji,rok,miesiac,stopniodni,dni_z_danymi,dni_w_miesiacu,sredn
 353200270,Mława,2026,8,15.3,31,31,18.3
 353200270,Mława,2026,9,99.4,30,30,14.5
 353200270,Mława,2026,10,253.6,31,31,9.7
+353200270,Mława,2026,11,476.7,30,30,2.1
 353200272,Olsztyn,2010,1,833.8,31,31,-8.9
 353200272,Olsztyn,2010,2,584.9,28,28,-2.9
 353200272,Olsztyn,2010,3,488.8,31,31,2.2
@@ -8421,6 +8462,7 @@ kod_stacji,nazwa_stacji,rok,miesiac,stopniodni,dni_z_danymi,dni_w_miesiacu,sredn
 353200272,Olsztyn,2026,8,17.6,31,31,17.9
 353200272,Olsztyn,2026,9,87.6,30,30,14.5
 353200272,Olsztyn,2026,10,250.6,31,31,9.8
+353200272,Olsztyn,2026,11,467.9,30,30,2.4
 353210280,Mikołajki,2010,1,857.7,31,31,-9.7
 353210280,Mikołajki,2010,2,604.3,28,28,-3.6
 353210280,Mikołajki,2010,3,504.1,31,31,1.7
@@ -8623,6 +8665,7 @@ kod_stacji,nazwa_stacji,rok,miesiac,stopniodni,dni_z_danymi,dni_w_miesiacu,sredn
 353210280,Mikołajki,2026,8,10.3,31,31,18.1
 353210280,Mikołajki,2026,9,76.8,30,30,14.9
 353210280,Mikołajki,2026,10,243.2,31,31,10.2
+353210280,Mikołajki,2026,11,455.0,30,30,2.8
 353230295,Białystok,2010,1,873.9,31,31,-10.2
 353230295,Białystok,2010,2,599.4,28,28,-3.4
 353230295,Białystok,2010,3,503.5,31,31,1.8
@@ -8825,6 +8868,7 @@ kod_stacji,nazwa_stacji,rok,miesiac,stopniodni,dni_z_danymi,dni_w_miesiacu,sredn
 353230295,Białystok,2026,8,16.7,31,31,18.0
 353230295,Białystok,2026,9,106.8,30,30,14.1
 353230295,Białystok,2026,10,267.3,31,31,9.4
+353230295,Białystok,2026,11,474.0,30,30,2.2
 354150100,Kołobrzeg-Dźwirzyno,2010,1,714.9,31,31,-5.1
 354150100,Kołobrzeg-Dźwirzyno,2010,2,518.8,28,28,-0.5
 354150100,Kołobrzeg-Dźwirzyno,2010,3,452.9,31,31,3.4
@@ -9027,6 +9071,7 @@ kod_stacji,nazwa_stacji,rok,miesiac,stopniodni,dni_z_danymi,dni_w_miesiacu,sredn
 354150100,Kołobrzeg-Dźwirzyno,2026,8,3.2,31,31,18.4
 354150100,Kołobrzeg-Dźwirzyno,2026,9,26.2,30,30,15.7
 354150100,Kołobrzeg-Dźwirzyno,2026,10,195.7,31,31,11.5
+354150100,Kołobrzeg-Dźwirzyno,2026,11,422.6,30,30,3.9
 354160105,Koszalin,2010,1,727.0,31,31,-5.5
 354160105,Koszalin,2010,2,525.7,28,28,-0.8
 354160105,Koszalin,2010,3,458.8,31,31,3.1
@@ -9229,6 +9274,7 @@ kod_stacji,nazwa_stacji,rok,miesiac,stopniodni,dni_z_danymi,dni_w_miesiacu,sredn
 354160105,Koszalin,2026,8,6.9,31,31,18.0
 354160105,Koszalin,2026,9,55.3,30,30,15.1
 354160105,Koszalin,2026,10,212.5,31,31,11.0
+354160105,Koszalin,2026,11,445.0,30,30,3.2
 354160115,Ustka,2010,1,714.0,31,31,-5.0
 354160115,Ustka,2010,2,524.9,28,28,-0.7
 354160115,Ustka,2010,3,458.9,31,31,3.2
@@ -9431,6 +9477,7 @@ kod_stacji,nazwa_stacji,rok,miesiac,stopniodni,dni_z_danymi,dni_w_miesiacu,sredn
 354160115,Ustka,2026,8,0.0,31,31,18.1
 354160115,Ustka,2026,9,30.8,30,30,15.8
 354160115,Ustka,2026,10,181.1,31,31,11.8
+354160115,Ustka,2026,11,406.5,30,30,4.5
 354170120,Łeba,2010,1,729.4,31,31,-5.5
 354170120,Łeba,2010,2,536.0,28,28,-1.1
 354170120,Łeba,2010,3,490.7,31,31,2.2
@@ -9633,6 +9680,7 @@ kod_stacji,nazwa_stacji,rok,miesiac,stopniodni,dni_z_danymi,dni_w_miesiacu,sredn
 354170120,Łeba,2026,8,6.3,31,31,17.4
 354170120,Łeba,2026,9,46.4,30,30,15.3
 354170120,Łeba,2026,10,199.8,31,31,11.4
+354170120,Łeba,2026,11,419.3,30,30,4.0
 354170125,Lębork,2010,1,742.0,31,31,-5.9
 354170125,Lębork,2010,2,532.9,28,28,-1.0
 354170125,Lębork,2010,3,465.4,31,31,2.9
@@ -9835,6 +9883,7 @@ kod_stacji,nazwa_stacji,rok,miesiac,stopniodni,dni_z_danymi,dni_w_miesiacu,sredn
 354170125,Lębork,2026,8,18.2,31,31,17.2
 354170125,Lębork,2026,9,81.4,30,30,14.6
 354170125,Lębork,2026,10,233.8,31,31,10.5
+354170125,Lębork,2026,11,455.0,30,30,2.8
 354180135,Hel,2010,1,701.9,31,31,-4.6
 354180135,Hel,2010,2,538.2,28,28,-1.2
 354180135,Hel,2010,3,489.4,31,31,2.2
@@ -10037,6 +10086,7 @@ kod_stacji,nazwa_stacji,rok,miesiac,stopniodni,dni_z_danymi,dni_w_miesiacu,sredn
 354180135,Hel,2026,8,0.0,31,31,17.9
 354180135,Hel,2026,9,36.7,30,30,15.6
 354180135,Hel,2026,10,182.8,31,31,11.8
+354180135,Hel,2026,11,389.7,30,30,5.0
 354180155,Gdańsk-Świbno,2013,1,640.4,31,31,-2.7
 354180155,Gdańsk-Świbno,2013,2,505.7,28,28,-0.1
 354180155,Gdańsk-Świbno,2013,3,600.2,31,31,-1.4
@@ -10203,6 +10253,7 @@ kod_stacji,nazwa_stacji,rok,miesiac,stopniodni,dni_z_danymi,dni_w_miesiacu,sredn
 354180155,Gdańsk-Świbno,2026,8,3.1,31,31,17.9
 354180155,Gdańsk-Świbno,2026,9,56.2,30,30,15.1
 354180155,Gdańsk-Świbno,2026,10,219.5,31,31,10.8
+354180155,Gdańsk-Świbno,2026,11,433.9,30,30,3.5
 354190160,Elbląg-Milejewo,2010,1,788.9,31,31,-7.4
 354190160,Elbląg-Milejewo,2010,2,559.8,28,28,-2.0
 354190160,Elbląg-Milejewo,2010,3,461.9,31,31,3.0
@@ -10405,6 +10456,7 @@ kod_stacji,nazwa_stacji,rok,miesiac,stopniodni,dni_z_danymi,dni_w_miesiacu,sredn
 354190160,Elbląg-Milejewo,2026,8,19.8,31,31,17.2
 354190160,Elbląg-Milejewo,2026,9,98.5,30,30,14.2
 354190160,Elbląg-Milejewo,2026,10,255.6,31,31,9.8
+354190160,Elbląg-Milejewo,2026,11,467.3,30,30,2.4
 354210185,Kętrzyn,2010,1,833.3,31,31,-8.9
 354210185,Kętrzyn,2010,2,587.6,28,28,-3.0
 354210185,Kętrzyn,2010,3,482.2,31,31,2.4
@@ -10607,6 +10659,7 @@ kod_stacji,nazwa_stacji,rok,miesiac,stopniodni,dni_z_danymi,dni_w_miesiacu,sredn
 354210185,Kętrzyn,2026,8,14.1,31,31,17.9
 354210185,Kętrzyn,2026,9,80.9,30,30,14.7
 354210185,Kętrzyn,2026,10,243.6,31,31,10.1
+354210185,Kętrzyn,2026,11,458.3,30,30,2.7
 354220195,Suwałki,2010,1,886.0,31,31,-10.6
 354220195,Suwałki,2010,2,617.0,28,28,-4.0
 354220195,Suwałki,2010,3,540.6,31,31,0.6
@@ -10809,3 +10862,4 @@ kod_stacji,nazwa_stacji,rok,miesiac,stopniodni,dni_z_danymi,dni_w_miesiacu,sredn
 354220195,Suwałki,2026,8,14.9,31,31,17.2
 354220195,Suwałki,2026,9,106.5,30,30,13.9
 354220195,Suwałki,2026,10,269.8,31,31,9.3
+354220195,Suwałki,2026,11,479.5,30,30,2.0
