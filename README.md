@@ -4,6 +4,8 @@
 
 Cytowanie: Bojakowski, K. (PROFIT ENERGY Konrad Bojakowski). *Stopniodni grzania w Polsce – stacje synoptyczne IMGW-PIB*. Zenodo. https://doi.org/10.5281/zenodo.24418033
 
+Ten sam zbiór jest też dostępny na portalu dane.gov.pl (dostawca: PROFIT ENERGY Konrad Bojakowski): https://dane.gov.pl/pl/dataset/44735
+
 Otwarte dane o stopniodniach grzania dla 54 stacji synoptycznych IMGW-PIB, aktualizowane co miesiąc.
 Z tych danych korzysta bezpłatny
 [kalkulator kosztów ogrzewania](https://energetycznybroker.pl/kalkulator-kosztow-ogrzewania.html)
