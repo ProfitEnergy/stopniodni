@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Przy wykorzystaniu danych prosimy o podanie źródła: Bojakowski K., PROFIT ENERGY Konrad Bojakowski (2026). Stopniodni grzania w Polsce – stacje IMGW-PIB (od 2010 r.). Zenodo. https://doi.org/10.5281/zenodo.24418033. Dane źródłowe: IMGW-PIB (dane przetworzone)."
+message: "Przy wykorzystaniu danych prosimy o podanie źródła: Bojakowski K., PROFIT ENERGY Konrad Bojakowski (2026). Stopniodni grzania w Polsce – stacje IMGW-PIB (od 2010 r.). Zenodo. https://doi.org/10.5281/zenodo.24418032. Dane źródłowe: IMGW-PIB (dane przetworzone)."
 title: "Stopniodni grzania w Polsce – stacje synoptyczne IMGW-PIB"
 type: dataset
 authors:
@@ -8,7 +8,7 @@ authors:
     affiliation: "PROFIT ENERGY Konrad Bojakowski"
     orcid: "https://orcid.org/0009-0006-8987-0169"
     website: "https://energetycznybroker.pl"
-doi: "10.5281/zenodo.24418033"
+doi: "10.5281/zenodo.24418032"
 license: CC-BY-4.0
 url: "https://energetycznybroker.pl/stopniodni.html"
 repository-code: "https://github.com/ProfitEnergy/stopniodni"
