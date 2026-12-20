@@ -1,8 +1,8 @@
 # Stopniodni grzania w Polsce – dane IMGW-PIB i kalkulator kosztów ogrzewania
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24418033.svg)](https://doi.org/10.5281/zenodo.24418033)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24418032.svg)](https://doi.org/10.5281/zenodo.24418032)
 
-Cytowanie: Bojakowski, K. (PROFIT ENERGY Konrad Bojakowski). *Stopniodni grzania w Polsce – stacje synoptyczne IMGW-PIB*. Zenodo. https://doi.org/10.5281/zenodo.24418033
+Cytowanie: Bojakowski, K. (PROFIT ENERGY Konrad Bojakowski). *Stopniodni grzania w Polsce – stacje synoptyczne IMGW-PIB*. Zenodo. https://doi.org/10.5281/zenodo.24418032
 
 Ten sam zbiór jest też dostępny na portalu dane.gov.pl (dostawca: PROFIT ENERGY Konrad Bojakowski): https://dane.gov.pl/pl/dataset/44735
 
