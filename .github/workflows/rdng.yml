@@ -2,7 +2,12 @@ name: Kopia indeksu gazu TGEgasDA (TGE)
 
 on:
   schedule:
-    - cron: '41 * * * *'
+    # GitHub uruchamia harmonogram nieregularnie (bywa co kilka godzin), dlatego dwa terminy w godzinie
+    - cron: '11,41 * * * *'
+  # dodatkowo po każdym biegu kopii cen RDN (PSE) i aktualizacji IMGW
+  workflow_run:
+    workflows: ['Kopia cen RDN (PSE)', 'Aktualizacja danych IMGW']
+    types: [completed]
   push:
     branches: [main]
     paths:
