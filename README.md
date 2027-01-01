@@ -38,7 +38,7 @@ użytkową i stałe straty.
 ## Gdzie zobaczyć gotowe liczby
 
 - [Kalkulator kosztów ogrzewania](https://energetycznybroker.pl/kalkulator-kosztow-ogrzewania.html) – wgrywasz faktury PDF za ciepło, kalkulator dobiera najbliższą stację IMGW i liczy zużycie z korektą pogodową.
-- [Stopniodni w Polsce – raport miesięczny](https://energetycznybroker.pl/stopniodni.html) – wszystkie stacje i miasta.
+- [Stopniodni w Polsce – raport miesięczny](https://energetycznybroker.pl/stopniodni.html) – wszystkie stacje i miasta. English version: [Heating degree days in Poland](https://energetycznybroker.pl/en/heating-degree-days-poland/).
 - [Stopniodni Warszawa](https://energetycznybroker.pl/stopniodni-warszawa.html) – miesiąc po miesiącu, sezony od 2020/21.
 - [Stopniodni dla gminy – kalkulator](https://energetycznybroker.pl/stopniodni-dla-gminy.html) – każda z 2324 gmin: miesiące i sezony od 2010, CSV; gmina ze stacją w promieniu 10 km dostaje jej pomiary, pozostałe – średnią ważoną odległością z 3 najbliższych stacji.
 - [Widżet „Stopniodni dla Twojej gminy” – jak wstawić na stronę](https://energetycznybroker.pl/jak-wstawic-widzet-stopniodni.html) – bezpłatna ramka dla stron gmin, spółdzielni i wspólnot: 5 największych miejscowości gminy, sezony grzewcze od 2021/22 z wykresem i miesiące rok do roku (lista miejscowości: `dane/gminy-miejscowosci.json`).
@@ -46,6 +46,7 @@ użytkową i stałe straty.
 - [Czy budynek zużywa za dużo ciepła](https://energetycznybroker.pl/czy-budynek-zuzywa-za-duzo-ciepla.html) – wskaźnik GJ/m² z korektą pogodową.
 - [Porównanie zużycia ciepła wielu budynków](https://energetycznybroker.pl/porownanie-zuzycia-ciepla-wielu-budynkow.html) – benchmark dla spółdzielni, zarządców i gmin.
 - [Ciepłomierz – jak odczytać GJ, moc i temperatury](https://energetycznybroker.pl/cieplomierz-jak-odczytac.html).
+- [Ceny i koszty ciepła w miastach](https://energetycznybroker.pl/koszty-ogrzewania.html) – stawki i przykładowe rachunki. English version: [District heating prices in Poland by city](https://energetycznybroker.pl/en/district-heating-prices-poland/) – 296 towns, PLN and EUR.
 - [Ile można zaoszczędzić na ogrzewaniu](https://energetycznybroker.pl/ile-mozna-zaoszczedzic-na-ogrzewaniu.html).
 
 ## Zawartość repozytorium
